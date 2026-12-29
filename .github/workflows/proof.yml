@@ -1,4 +1,4 @@
-name: proof 2026-12-29
+name: proof-2026-12-29
 on:
   push:
     branches: ["evidence/**"]
